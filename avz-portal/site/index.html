@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Агроветзащита — ветеринарные препараты</title>
+<link rel="icon" href="img/logo.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<header class="header">
+<a href="./"><img src="img/logo.svg" width="54" height="56" alt="Агроветзащита"></a>
+<nav id="nav"><a href="#catalog">Каталог</a><a href="#about">О компании</a><a href="#contacts">Контакты</a></nav>
+<a class="cart" href="#" aria-label="Корзина"><img src="img/cart.svg" alt=""></a>
+<button class="burger" aria-label="Меню" aria-controls="nav" aria-expanded="false"></button>
+<button class="btn login-btn" data-open="login" aria-label="Войти"><span>Войти</span><img src="img/user.svg" alt=""></button>
+</header>
+<main>
+<section class="hero">
+<h1>Больше не кусают</h1>
+<p>Вши, блохи и клещи – паразиты, которые так и норовят атаковать вашего питомца. Как защитить четвероногого друга и при этом не навредить ему?</p>
+<a class="btn light" href="#blog">Узнать больше</a>
+<div class="dashes" aria-hidden="true"><i></i><i></i><i></i></div>
+</section>
+<section id="catalog"><h2>Производство ветеринарных препаратов</h2><div class="row categories">
+<a class="card category" href="#"><h3>Домашние животные</h3><img src="img/cat.webp" alt="Домашние животные"></a>
+<a class="card category" href="#"><h3><span class=wide>Сельскохозяйственные животные</span><span class=narrow>Сельскохоз. животные</span></h3><img src="img/cow.webp" alt="Сельскохозяйственные животные"></a>
+</div></section>
+<section id="about"><h2>Наши преимущества</h2><div class="row">
+<a class="card advantage" href="#"><img src="img/production.webp" alt=""><span>Собственное производство<img src="img/arrow.svg" alt=""></span></a>
+<a class="card advantage" href="#"><img src="img/doctor.webp" alt=""><span>Опытные сотрудники<img src="img/arrow.svg" alt=""></span></a>
+<a class="card advantage" href="#"><img src="img/range.webp" alt=""><span>Широкий ассортимент<img src="img/arrow.svg" alt=""></span></a>
+</div></section>
+<section><h2>Полезное</h2><div class="row">
+<article class="card useful"><img src="img/articles.webp" alt=""><h3>Советы и статьи</h3><p>по уходу за животными</p><a class="btn" href="#">Перейти</a></article>
+<article class="card useful"><img src="img/seminars.webp" alt=""><h3>Семинары</h3><p>для ветеринарных врачей</p><a class="btn" href="#">Перейти</a></article>
+<article class="card useful"><img src="img/awards.webp" alt=""><h3>Награды и достижения</h3><p>компании агроветзащита</p><a class="btn" href="#">Перейти</a></article>
+</div></section>
+<section id="blog"><h2>Блог</h2>
+<div class="blog-head"><h3>Популярное</h3><a class="more" href="#">Читать все новости</a></div>
+<div class="row posts">
+<article class="post"><img src="img/dog.webp" alt=""><time datetime="2025-06-15">15 ИЮНЬ 2025 | ОТ AVZ</time><h3>Здоровье ваших питомцев</h3><p>В мире, где забота о питомцах выходит на новый уровень, мы объединяем передовые научные разработки и многолетний опыт ветеринарии.</p><a class="more" href="#">Читать далее</a></article>
+<article class="post"><img src="img/pill.webp" alt=""><time datetime="2024-04-23">23 АПРЕЛЬ 2024 | ОТ AVZ</time><h3>Новый корм для питомцев</h3><p>Ученые разработали новый корм, обогащенный пробиотиками и натуральными антиоксидантами, который укрепляет иммунитет и улучшает пищеварение.</p><a class="more" href="#">Читать далее</a></article>
+<article class="post"><img src="img/puppy.webp" alt=""><time datetime="2023-07-12">12 ИЮЛЬ 2023 | ОТ AVZ</time><h3>Болезнь у питомца?</h3><p>Теперь следить за здоровьем питомца стало проще! Умные ошейники с датчиками пульса, GPS-трекерами и мониторингом активности помогают вовремя заметить тревожные симптомы.</p><a class="more" href="#">Читать далее</a></article>
+<article class="post"><img src="img/pig.webp" alt=""><time datetime="2024-09-30">30 СЕНТЯБРЬ 2024 | ОТ AVZ</time><h3>Гипоаллергенные корма</h3><p>Новая линейка витаминных комплексов на основе природных компонентов помогает поддерживать суставы, шерсть и сердце животных.</p><a class="more" href="#">Читать далее</a></article>
+</div></section>
+<section class="contacts" id="contacts">
+<h2>Связаться с нами</h2>
+<p>Не стесняйтесь обращаться к нам в любое время.<br>Мы скоро свяжимся с вами!</p>
+<form id="contact" method="post">
+<input type="text" name="name" placeholder="Имя" aria-label="Имя" autocomplete="name" required><input type="email" name="email" placeholder="Email" aria-label="Email" autocomplete="email" required>
+<textarea name="message" placeholder="Сообщение" aria-label="Сообщение" required></textarea>
+<button class="btn light">Отправить</button>
+</form>
+</section>
+</main>
+<footer class="footer">
+<div class="brand"><img src="img/logo.svg" width="54" height="56" alt=""><p>© 2025 ООО "НВЦ Агроветзащита".<br>Все права защищены.</p>
+<a href="#" aria-label="Одноклассники"><img src="img/ok.svg" alt=""></a> <a href="#" aria-label="ВКонтакте"><img src="img/vk.svg" alt=""></a> <a href="#" aria-label="Telegram"><img src="img/telegram.svg" alt=""></a></div>
+<div><h3>О компании</h3><a href="#">Где купить</a><a href="#">АВЗ консалтинг</a><a href="#">Правила сайта</a><a href="#">Условия обработки cookie</a></div>
+<div><h3>Документы и помощь</h3><a href="#">Советы по уходу</a><a href="#">Контакты</a><a href="#">Покупка, доставка, оплата</a></div>
+<div><h3>Каталог</h3><a href="#">Защита от блох и клещей</a><a href="#">Уход за глазами</a><a href="#">Уход за ушами</a></div>
+<div><h3>Продукция</h3><a href="#">Шампуни</a><a href="#">Средства от глистов</a><a href="#">Витамины и минералы</a></div>
+</footer>
+
+<dialog id="login" class="auth" aria-label="Вход">
+<img src="img/login.webp" alt="">
+<form method="dialog"><h2>Войти</h2>
+<input type="text" name="login" placeholder="Введите Имя или Email" aria-label="Введите Имя или Email" autocomplete="username" required><div class="password"><input type="password" name="password" placeholder="Введите пароль" aria-label="Введите пароль" autocomplete="current-password" required><button type="button" class="eye" aria-label="Показать пароль"><img src="img/eye.svg" alt=""></button></div>
+<button class="btn">Войти</button>
+<p>У вас еще нет аккаунта? <button type="button" class="link" data-open="register">Зарегистрироваться</button></p>
+<p><a href="#">Забыли пароль?</a></p></form>
+</dialog>
+<dialog id="register" class="auth reverse" aria-label="Регистрация">
+<img src="img/register.webp" alt="">
+<form method="dialog"><h2>Создайте аккаунт</h2>
+<p>Зарегистрируйтесь и откройте новые возможности в ветеринарной фармацевтике</p>
+<input type="text" name="name" placeholder="Введите Имя" aria-label="Введите Имя" autocomplete="name" required><input type="email" name="email" placeholder="Введите Email" aria-label="Введите Email" autocomplete="email" required><div class="password"><input type="password" name="password" placeholder="Придумайте пароль" aria-label="Придумайте пароль" autocomplete="new-password" required minlength="8"><button type="button" class="eye" aria-label="Показать пароль"><img src="img/eye.svg" alt=""></button></div>
+<button class="btn">Зарегистрироваться</button>
+<p>Продолжая, вы соглашаетесь с нашими<br><a href="#">Условиями</a> и <a href="#">Политикой конфиденциальности</a></p>
+<p>У вас уже есть аккаунт? <button type="button" class="link" data-open="login">Войти</button></p></form>
+</dialog>
+<dialog id="thanks" aria-labelledby="thanks-title">
+<h2 id="thanks-title">Спасибо за ваше сообщение!</h2>
+<p>Мы получили ваше обращение и постараемся ответить как можно скорее.</p>
+<p>Если у вас срочный вопрос, вы можете связаться с нами по телефону:<br><a href="tel:+74956482626">+7 (495) 648-26-26</a> или <a href="tel:+74956467252">+ 7 (495) 646-72-52</a></p>
+<p>Хорошего дня!</p>
+</dialog>
+</body>
+</html>
